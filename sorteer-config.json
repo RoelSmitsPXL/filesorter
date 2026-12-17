@@ -1,0 +1,14 @@
+{
+  "defaultFolder": "Overig",
+  "ignore": ["desktop.ini", "*.tmp", "*.crdownload"],
+  "rules": [
+    { "folder": "Afbeeldingen",  "extensions": [".jpg", ".jpeg", ".png", ".gif", ".webp"] },
+    { "folder": "Documenten",    "extensions": [".pdf", ".doc", ".docx", ".txt"] },
+    { "folder": "Spreadsheets",  "extensions": [".xls", ".xlsx", ".csv"] },
+    { "folder": "Presentaties",  "extensions": [".ppt", ".pptx"] },
+    { "folder": "Archieven",     "extensions": [".zip", ".rar", ".7z"] },
+    { "folder": "Installers",    "extensions": [".exe", ".msi", ".iso"] },
+    { "folder": "Media",         "extensions": [".mp3", ".wav", ".mp4", ".mkv"] },
+    { "folder": "Code",          "extensions": [".ps1", ".py", ".sh", ".js", ".html"] }
+  ]
+}
